@@ -1,0 +1,29 @@
+@api = http://localhost:5080
+@assessment = 8a7f2a52-9c1e-4c55-a3f4-2b1d6f0e7c11
+
+### Assessments
+GET {{api}}/api/assessments
+
+### Candidate view (no keys)
+GET {{api}}/api/assessments/{{assessment}}
+
+### Reviewer view: item statistics, DIF, miskey and leak flags
+GET {{api}}/api/assessments/{{assessment}}/item-health
+
+### Pilot overview and detector accuracy
+GET {{api}}/api/reports/pilot
+
+### Start an attempt
+POST {{api}}/api/attempts
+Content-Type: application/json
+
+{ "assessmentId": "{{assessment}}", "candidateRef": "cand-001" }
+
+### Answer item 1 (replace the attempt id)
+PUT {{api}}/api/attempts/REPLACE-ATTEMPT-ID/responses/1
+Content-Type: application/json
+
+{ "option": "D", "elapsedMs": 31000 }
+
+### Submit
+POST {{api}}/api/attempts/REPLACE-ATTEMPT-ID/submit

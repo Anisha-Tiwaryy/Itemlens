@@ -1,0 +1,10 @@
+# Local SQL Server 2022 for the API's default provider.
+# Start it with: docker compose up -d   (then run the API; the schema is created on first start)
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "ItemLens!Dev123"
+    ports:
+      - "1433:1433"

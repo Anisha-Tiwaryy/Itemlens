@@ -1,0 +1,112 @@
+{
+  "demo": [
+    {
+      "Check": "DIF items (ETS B or C)",
+      "Planted": 5,
+      "Flagged": 4,
+      "TruePositives": 4,
+      "Recall": 0.8,
+      "Precision": 1
+    },
+    {
+      "Check": "DIF items (ETS C only)",
+      "Planted": 5,
+      "Flagged": 4,
+      "TruePositives": 4,
+      "Recall": 0.8,
+      "Precision": 1
+    },
+    {
+      "Check": "Miskeyed items",
+      "Planted": 2,
+      "Flagged": 2,
+      "TruePositives": 2,
+      "Recall": 1,
+      "Precision": 1
+    },
+    {
+      "Check": "Miskeys with the correct key suggested",
+      "Planted": 2,
+      "Flagged": 2,
+      "TruePositives": 2,
+      "Recall": 1,
+      "Precision": 1
+    },
+    {
+      "Check": "Leaked items",
+      "Planted": 8,
+      "Flagged": 8,
+      "TruePositives": 8,
+      "Recall": 1,
+      "Precision": 1
+    },
+    {
+      "Check": "Rapid-guessing candidates",
+      "Planted": 90,
+      "Flagged": 90,
+      "TruePositives": 90,
+      "Recall": 1,
+      "Precision": 1
+    },
+    {
+      "Check": "Pre-knowledge candidates",
+      "Planted": 25,
+      "Flagged": 26,
+      "TruePositives": 25,
+      "Recall": 1,
+      "Precision": 0.9615384615384616
+    }
+  ],
+  "heldOut": [
+    {
+      "Check": "DIF items (ETS B or C)",
+      "Planted": 250,
+      "Flagged": 243,
+      "TruePositives": 239
+    },
+    {
+      "Check": "DIF items (ETS C only)",
+      "Planted": 250,
+      "Flagged": 210,
+      "TruePositives": 209
+    },
+    {
+      "Check": "Miskeyed items",
+      "Planted": 100,
+      "Flagged": 98,
+      "TruePositives": 98
+    },
+    {
+      "Check": "Miskeys with the correct key suggested",
+      "Planted": 100,
+      "Flagged": 98,
+      "TruePositives": 98
+    },
+    {
+      "Check": "Leaked items",
+      "Planted": 400,
+      "Flagged": 400,
+      "TruePositives": 400
+    },
+    {
+      "Check": "Rapid-guessing candidates",
+      "Planted": 4500,
+      "Flagged": 4497,
+      "TruePositives": 4497
+    },
+    {
+      "Check": "Pre-knowledge candidates",
+      "Planted": 1250,
+      "Flagged": 1243,
+      "TruePositives": 1232
+    }
+  ],
+  "reliability": {
+    "Kr20AsPiloted": 0.8866768398289486,
+    "Kr20Cleaned": 0.9070148330525135,
+    "Kr20Operational": 0.8442363425898083,
+    "SemOperational": 2.0017370354530617,
+    "OperationalItems": 26,
+    "IncludedCandidates": 2884
+  }
+}

@@ -1,0 +1,58 @@
+/* ItemLens design tokens: every component reads from these, never from raw values. */
+:root {
+  --il-font: "Segoe UI", system-ui, -apple-system, sans-serif;
+  --il-color-text: #1b1f24;
+  --il-color-muted: #5b6470;
+  --il-color-surface: #ffffff;
+  --il-color-canvas: #f4f6f8;
+  --il-color-border: #d8dde3;
+  --il-color-primary: #1f4e9c;
+  --il-color-primary-hover: #183e7c;
+  --il-color-danger: #b42318;
+  --il-color-danger-bg: #fdecea;
+  --il-color-warning: #8a5a00;
+  --il-color-warning-bg: #fff4d6;
+  --il-color-info: #1f4e9c;
+  --il-color-info-bg: #e7eefb;
+  --il-color-success: #1d6b3a;
+  --il-color-success-bg: #e6f4ea;
+  --il-radius: 6px;
+  --il-space-1: 4px;
+  --il-space-2: 8px;
+  --il-space-3: 12px;
+  --il-space-4: 16px;
+  --il-space-6: 24px;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: var(--il-font); color: var(--il-color-text); background: var(--il-color-canvas); }
+
+.il-button { font: inherit; border-radius: var(--il-radius); padding: var(--il-space-2) var(--il-space-4); border: 1px solid transparent; cursor: pointer; }
+.il-button:disabled { opacity: 0.5; cursor: not-allowed; }
+.il-button--primary { background: var(--il-color-primary); color: #fff; }
+.il-button--primary:hover:not(:disabled) { background: var(--il-color-primary-hover); }
+.il-button--secondary { background: var(--il-color-surface); color: var(--il-color-text); border-color: var(--il-color-border); }
+
+.il-card { background: var(--il-color-surface); border: 1px solid var(--il-color-border); border-radius: var(--il-radius); padding: var(--il-space-4); margin-bottom: var(--il-space-4); }
+.il-card__title { margin: 0 0 var(--il-space-3); font-size: 1.05rem; }
+
+.il-badge { display: inline-block; border-radius: 999px; padding: 2px var(--il-space-2); font-size: 0.75rem; font-weight: 600; }
+.il-badge--danger { color: var(--il-color-danger); background: var(--il-color-danger-bg); }
+.il-badge--warning { color: var(--il-color-warning); background: var(--il-color-warning-bg); }
+.il-badge--info { color: var(--il-color-info); background: var(--il-color-info-bg); }
+.il-badge--success { color: var(--il-color-success); background: var(--il-color-success-bg); }
+.il-badge--neutral { color: var(--il-color-muted); background: var(--il-color-canvas); }
+
+.il-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.il-table th, .il-table td { text-align: left; padding: var(--il-space-2); border-bottom: 1px solid var(--il-color-border); vertical-align: top; }
+.il-table th button { all: unset; cursor: pointer; font-weight: 600; }
+
+.il-layout { max-width: 1100px; margin: 0 auto; padding: var(--il-space-6) var(--il-space-4); }
+.il-tabs { display: flex; gap: var(--il-space-2); margin-bottom: var(--il-space-4); }
+.il-option { display: block; padding: var(--il-space-2) var(--il-space-3); border: 1px solid var(--il-color-border); border-radius: var(--il-radius); margin-bottom: var(--il-space-2); cursor: pointer; }
+.il-option--selected { border-color: var(--il-color-primary); background: var(--il-color-info-bg); }
+.il-muted { color: var(--il-color-muted); }
+.il-error { color: var(--il-color-danger); }
+.il-row { display: flex; gap: var(--il-space-2); align-items: center; justify-content: space-between; }
+.il-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--il-space-3); }
+.il-stat__value { font-size: 1.4rem; font-weight: 600; }
